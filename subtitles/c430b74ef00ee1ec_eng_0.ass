@@ -1,0 +1,468 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.85,0:01:28.65,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:28.73,0:01:31.89,Default,,0,0,0,,Bloom was possessed\Nby an evil shadow virus
+Dialogue: 0,0:01:31.97,0:01:33.93,Default,,0,0,0,,while on a mystic journey.
+Dialogue: 0,0:01:34.01,0:01:36.61,Default,,0,0,0,,She lost control over her powers
+Dialogue: 0,0:01:36.69,0:01:39.49,Default,,0,0,0,,and attacked Alfea's magic archive.
+Dialogue: 0,0:01:39.57,0:01:41.57,Default,,0,0,0,,The fairies fought bravely,
+Dialogue: 0,0:01:41.65,0:01:44.73,Default,,0,0,0,,but she was able\Nto pass the Codex to Kerborg
+Dialogue: 0,0:01:44.81,0:01:47.41,Default,,0,0,0,,before Avalon arrived\Nand cured her.
+Dialogue: 0,0:02:04.77,0:02:06.89,Default,,0,0,0,,These must remain a secret.
+Dialogue: 0,0:02:06.97,0:02:08.65,Default,,0,0,0,,You know what to do.
+Dialogue: 0,0:02:08.73,0:02:11.65,Default,,0,0,0,,These may be\Nour best hope after all.
+Dialogue: 0,0:02:11.73,0:02:13.29,Default,,0,0,0,,Come in.
+Dialogue: 0,0:02:13.37,0:02:16.17,Default,,0,0,0,,Good morning, Miss Faragonda.\NYou wanted to see us?
+Dialogue: 0,0:02:16.25,0:02:17.93,Default,,0,0,0,,Yes, we need to talk.
+Dialogue: 0,0:02:19.13,0:02:22.81,Default,,0,0,0,,Well, Winx, we've had a very\Ndifficult time lately, haven't we?
+Dialogue: 0,0:02:22.89,0:02:25.25,Default,,0,0,0,,That's an understatement,\Nif I ever heard one.
+Dialogue: 0,0:02:25.33,0:02:27.05,Default,,0,0,0,,As you all know, Lord Darkar
+Dialogue: 0,0:02:27.13,0:02:29.49,Default,,0,0,0,,already has three pieces\Nof the Codex.
+Dialogue: 0,0:02:29.57,0:02:31.13,Default,,0,0,0,,Now if he obtains the fourth one,
+Dialogue: 0,0:02:31.21,0:02:33.73,Default,,0,0,0,,his magical powers\Nwill be impossible to beat.
+Dialogue: 0,0:02:33.81,0:02:35.49,Default,,0,0,0,,Oh! That'd be so awful!
+Dialogue: 0,0:02:35.57,0:02:37.17,Default,,0,0,0,,"Oh! That'd be so awful(!)"
+Dialogue: 0,0:02:37.25,0:02:41.21,Default,,0,0,0,,Then do something about it instead\Nof just standing there complaining!
+Dialogue: 0,0:02:41.29,0:02:43.49,Default,,0,0,0,,You're the one\Nwho's all talk, Stella!
+Dialogue: 0,0:02:43.57,0:02:45.61,Default,,0,0,0,,Like you could do anything\Nagainst the Trix!
+Dialogue: 0,0:02:45.69,0:02:48.69,Default,,0,0,0,,As long as you, fairies,\Nremain quarrelsome and divided,
+Dialogue: 0,0:02:48.77,0:02:52.45,Default,,0,0,0,,you are useless in the struggle\Nagainst Lord Darkar!
+Dialogue: 0,0:02:52.53,0:02:54.13,Default,,0,0,0,,In light of the situation,
+Dialogue: 0,0:02:54.21,0:02:57.73,Default,,0,0,0,,I feel the need\Nto take drastic actions.
+Dialogue: 0,0:02:59.85,0:03:02.77,Default,,0,0,0,,Are you sure you don't mind\Nmy coming uninvited.
+Dialogue: 0,0:03:02.85,0:03:04.77,Default,,0,0,0,,Of course not, Avalon.\NIt's a pleasure.
+Dialogue: 0,0:03:04.85,0:03:08.25,Default,,0,0,0,,Besides, four eyes are better\Nthan two when looking for magic.
+Dialogue: 0,0:03:08.33,0:03:09.77,Default,,0,0,0,,Oh! Can it be? Yes!
+Dialogue: 0,0:03:09.85,0:03:12.21,Default,,0,0,0,,It's a red-guilded Venus Fly Orchid!
+Dialogue: 0,0:03:12.29,0:03:14.41,Default,,0,0,0,,Very effective in hypnosis spells.
+Dialogue: 0,0:03:14.49,0:03:16.89,Default,,0,0,0,,Hmm. You don't say?
+Dialogue: 0,0:03:19.13,0:03:20.17,Default,,0,0,0,,My! What a lively one!
+Dialogue: 0,0:03:20.25,0:03:21.25,Default,,0,0,0,,But, no matter.
+Dialogue: 0,0:03:21.33,0:03:22.81,Default,,0,0,0,,It will soon be in my basket.
+Dialogue: 0,0:03:22.89,0:03:25.01,Default,,0,0,0,,Uh, I'll just go look around\Nover there.
+Dialogue: 0,0:03:25.09,0:03:27.05,Default,,0,0,0,,Sure! Now then,\Nlet's see your petals...
+Dialogue: 0,0:03:27.13,0:03:28.93,Default,,0,0,0,,I'll see you later!
+Dialogue: 0,0:03:30.53,0:03:32.73,Default,,0,0,0,,Hmm...What have we here?
+Dialogue: 0,0:03:32.81,0:03:33.85,Default,,0,0,0,,Argh! My eyes!
+Dialogue: 0,0:03:33.93,0:03:35.89,Default,,0,0,0,,My eyes! I can't see! I can't...
+Dialogue: 0,0:03:35.97,0:03:36.97,Default,,0,0,0,,Argh!
+Dialogue: 0,0:03:43.61,0:03:45.69,Default,,0,0,0,,Well, then.\NWhat do you have in mind?
+Dialogue: 0,0:03:45.77,0:03:47.25,Default,,0,0,0,,I'm sending you on a vacation.
+Dialogue: 0,0:03:47.33,0:03:48.33,Default,,0,0,0,,On a what?
+Dialogue: 0,0:03:48.41,0:03:50.17,Default,,0,0,0,,Excuse me,\Nbut it doesn't seem logical
+Dialogue: 0,0:03:50.25,0:03:52.09,Default,,0,0,0,,to take a vacation\Nat such a critical time!
+Dialogue: 0,0:03:52.17,0:03:55.13,Default,,0,0,0,,On the contrary! A vacation\Nis exactly what you need.
+Dialogue: 0,0:03:55.21,0:03:56.61,Default,,0,0,0,,Now, listen carefully.
+Dialogue: 0,0:03:57.85,0:04:00.37,Default,,0,0,0,,The Wildlands\Nare three habitats in one.
+Dialogue: 0,0:04:00.45,0:04:02.97,Default,,0,0,0,,Up in the mountains,\Nyou'll find a winter paradise
+Dialogue: 0,0:04:03.05,0:04:04.97,Default,,0,0,0,,with excellent skiing facilities,
+Dialogue: 0,0:04:05.05,0:04:07.93,Default,,0,0,0,,while the Great Wildland Desert\Nand the Savanna region
+Dialogue: 0,0:04:08.01,0:04:12.29,Default,,0,0,0,,host a wide variety\Nof animals and exotic plants.
+Dialogue: 0,0:04:12.37,0:04:15.53,Default,,0,0,0,,Oh! Look how beautiful that one is.
+Dialogue: 0,0:04:15.61,0:04:18.53,Default,,0,0,0,,Ha! Didn't I say\Nyou'd end up in my basket?
+Dialogue: 0,0:04:18.61,0:04:20.77,Default,,0,0,0,,Avalon! I've got all that I need...
+Dialogue: 0,0:04:20.85,0:04:22.77,Default,,0,0,0,,Oh, my word! Avalon!
+Dialogue: 0,0:04:26.85,0:04:29.77,Default,,0,0,0,,A Carollia Nex?! Poor Avalon!
+Dialogue: 0,0:04:29.85,0:04:32.09,Default,,0,0,0,,I must find help without delay!
+Dialogue: 0,0:04:32.17,0:04:34.69,Default,,0,0,0,,You will be leaving today\Nfor the city of Ad Quistes
+Dialogue: 0,0:04:34.77,0:04:37.21,Default,,0,0,0,,where you'll buy\Nsupplies and clothes.
+Dialogue: 0,0:04:37.29,0:04:38.97,Default,,0,0,0,,Yes! Shopping!
+Dialogue: 0,0:04:39.05,0:04:41.61,Default,,0,0,0,,For crying out loud!\NCan't you think of anything else.
+Dialogue: 0,0:04:41.69,0:04:43.93,Default,,0,0,0,,As if you weren't\Nall thinking the same thing!
+Dialogue: 0,0:04:44.01,0:04:46.65,Default,,0,0,0,,Calm down, girls!\NThis vacation will help you relax
+Dialogue: 0,0:04:46.73,0:04:48.93,Default,,0,0,0,,and regain your spirit\Nof cooperation.
+Dialogue: 0,0:04:49.01,0:04:52.13,Default,,0,0,0,,But what about all the classes\Nthat we'll be missing?
+Dialogue: 0,0:04:52.21,0:04:53.69,Default,,0,0,0,,This is much more important.
+Dialogue: 0,0:04:53.77,0:04:56.09,Default,,0,0,0,,Also, keep in mind\Nthat in the Wildlands,
+Dialogue: 0,0:04:56.17,0:04:57.81,Default,,0,0,0,,magic energy is very low.
+Dialogue: 0,0:04:57.89,0:04:58.89,Default,,0,0,0,,No magic?
+Dialogue: 0,0:04:58.97,0:05:01.45,Default,,0,0,0,,Oh no! What if something\Ngoes wrong? What do we do?
+Dialogue: 0,0:05:01.53,0:05:02.93,Default,,0,0,0,,You'll have to use your wits.
+Dialogue: 0,0:05:03.01,0:05:05.93,Default,,0,0,0,,But, just to be on the safe side,\NI've invited a few Specialists.
+Dialogue: 0,0:05:06.01,0:05:07.01,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:05:07.09,0:05:08.97,Default,,0,0,0,,Now, easy does it with those boys.
+Dialogue: 0,0:05:09.05,0:05:11.09,Default,,0,0,0,,Is that clear? Dismissed!
+Dialogue: 0,0:05:12.89,0:05:14.81,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:14.89,0:05:16.57,Default,,0,0,0,,It's an emergency!
+Dialogue: 0,0:05:20.85,0:05:24.45,Default,,0,0,0,,I'm worried will miss something\Nimportant in class, that's all.
+Dialogue: 0,0:05:24.53,0:05:25.89,Default,,0,0,0,,School work is a pain!
+Dialogue: 0,0:05:25.97,0:05:28.13,Default,,0,0,0,,I, for one, deserve a nice vacation.
+Dialogue: 0,0:05:28.21,0:05:30.73,Default,,0,0,0,,It's always about you,\Nisn't it, Stella?
+Dialogue: 0,0:05:30.81,0:05:33.13,Default,,0,0,0,,Musa, would you just lay off!
+Dialogue: 0,0:05:33.21,0:05:35.01,Default,,0,0,0,,Girls, let's not argue, okay?
+Dialogue: 0,0:05:35.09,0:05:37.29,Default,,0,0,0,,We don't want to ruin this vacation.
+Dialogue: 0,0:05:42.05,0:05:45.49,Default,,0,0,0,,Ah, thank goodness,\Nyou came right away!
+Dialogue: 0,0:05:45.57,0:05:49.49,Default,,0,0,0,,Professor Avalon's been poisoned\Nby a venimous flower.
+Dialogue: 0,0:05:49.57,0:05:52.33,Default,,0,0,0,,Fly to Alfea and ask Wizgiz\Nto prepare the lab.
+Dialogue: 0,0:05:52.41,0:05:54.65,Default,,0,0,0,,- Will Avalon be okay?\N- I don't know.
+Dialogue: 0,0:05:54.73,0:05:56.77,Default,,0,0,0,,Counteracting plant venom\Nis very difficult.
+Dialogue: 0,0:05:56.85,0:05:59.21,Default,,0,0,0,,But I know a universal antidote.
+Dialogue: 0,0:05:59.29,0:06:01.05,Default,,0,0,0,,- What?\N- The Sora Alga!
+Dialogue: 0,0:06:01.13,0:06:03.21,Default,,0,0,0,,It grows in Pixie Village.
+Dialogue: 0,0:06:03.29,0:06:05.41,Default,,0,0,0,,Wait here. I'll be back in no time!
+Dialogue: 0,0:06:05.49,0:06:06.49,Default,,0,0,0,,No, wait...
+Dialogue: 0,0:06:06.57,0:06:08.93,Default,,0,0,0,,Livi! Faragonda\Nforbade you to go back there.
+Dialogue: 0,0:06:09.01,0:06:10.65,Default,,0,0,0,,Lord Darkar might see you!
+Dialogue: 0,0:06:10.73,0:06:13.45,Default,,0,0,0,,Oh, that's right!\NBut what about poor Avalon?
+Dialogue: 0,0:06:13.53,0:06:16.97,Default,,0,0,0,,But we risk putting the whole\Nof Magix in serious danger.
+Dialogue: 0,0:06:17.05,0:06:19.29,Default,,0,0,0,,On the other hand,\Nwe can't let our friend down.
+Dialogue: 0,0:06:19.37,0:06:21.09,Default,,0,0,0,,And Darkar is so focused\Non the Winx,
+Dialogue: 0,0:06:21.17,0:06:22.65,Default,,0,0,0,,he probably doesn't see us.
+Dialogue: 0,0:06:22.73,0:06:24.57,Default,,0,0,0,,Fly to the village\Nand keep a low profile.
+Dialogue: 0,0:06:24.65,0:06:26.05,Default,,0,0,0,,I'll get Avalon to Alfea.
+Dialogue: 0,0:06:26.13,0:06:28.89,Default,,0,0,0,,I'll be back in two shakes\Nof a snake's tail!
+Dialogue: 0,0:06:30.21,0:06:33.45,Default,,0,0,0,,No, I meant to say:\Ntwo shakes of a shark's tail.
+Dialogue: 0,0:06:33.53,0:06:36.09,Default,,0,0,0,,Or, um...Is it a pig's tail?
+Dialogue: 0,0:06:36.17,0:06:37.17,Default,,0,0,0,,Just go!
+Dialogue: 0,0:06:37.25,0:06:38.65,Default,,0,0,0,,Mmph!
+Dialogue: 0,0:06:47.45,0:06:48.85,Default,,0,0,0,,Perfect!
+Dialogue: 0,0:06:50.13,0:06:51.77,Default,,0,0,0,,Just as I planned...
+Dialogue: 0,0:06:54.33,0:06:56.13,Default,,0,0,0,,Icy! Where are you?
+Dialogue: 0,0:06:59.09,0:07:01.85,Default,,0,0,0,,You hollered, my Lord!
+Dialogue: 0,0:07:01.93,0:07:04.09,Default,,0,0,0,,Follow that Pixie\Nto Pixie Village.
+Dialogue: 0,0:07:04.17,0:07:08.65,Default,,0,0,0,,Find the Codex that's hidden there\Nand bring it back to me!
+Dialogue: 0,0:07:08.73,0:07:11.45,Default,,0,0,0,,Very well. I'm on it!
+Dialogue: 0,0:07:11.53,0:07:12.97,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:07:13.05,0:07:14.61,Default,,0,0,0,,I'm a genius.
+Dialogue: 0,0:07:16.25,0:07:18.21,Default,,0,0,0,,Woah!
+Dialogue: 0,0:07:19.93,0:07:21.81,Default,,0,0,0,,Woah!
+Dialogue: 0,0:07:21.89,0:07:23.37,Default,,0,0,0,,Show me, Icy.
+Dialogue: 0,0:07:23.45,0:07:26.49,Default,,0,0,0,,Icy! Don't let that Pixie\Nout of your sight!
+Dialogue: 0,0:07:26.57,0:07:27.57,Default,,0,0,0,,You got it!
+Dialogue: 0,0:07:27.65,0:07:30.01,Default,,0,0,0,,Come on, you stupid monsters!
+Dialogue: 0,0:07:30.09,0:07:31.09,Default,,0,0,0,,Move!
+Dialogue: 0,0:07:33.25,0:07:34.97,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:07:39.53,0:07:40.93,Default,,0,0,0,,Oh, this'll be great!
+Dialogue: 0,0:07:41.01,0:07:43.13,Default,,0,0,0,,I hope you all\Nbrought a swimsuit, tee-hee!
+Dialogue: 0,0:07:43.21,0:07:45.21,Default,,0,0,0,,And long underwear!
+Dialogue: 0,0:07:58.17,0:08:00.73,Default,,0,0,0,,Looks like they're all here!\NHello, ladies!
+Dialogue: 0,0:08:00.81,0:08:02.21,Default,,0,0,0,,Ready for some fun?
+Dialogue: 0,0:08:02.29,0:08:03.69,Default,,0,0,0,,During this vacation,
+Dialogue: 0,0:08:03.77,0:08:05.97,Default,,0,0,0,,you'll be able to spend\Nall your time with Brandon.
+Dialogue: 0,0:08:06.05,0:08:07.93,Default,,0,0,0,,That's real relationship stuff,\Nyou know.
+Dialogue: 0,0:08:08.01,0:08:09.49,Default,,0,0,0,,Amore, sweetie, I adore my boy,
+Dialogue: 0,0:08:09.57,0:08:11.85,Default,,0,0,0,,but what you're proposing\Nsounds very stressful,
+Dialogue: 0,0:08:11.93,0:08:14.13,Default,,0,0,0,,and a vacation\Nshould be fun and relaxing.
+Dialogue: 0,0:08:14.21,0:08:15.89,Default,,0,0,0,,But love's a serious thing!
+Dialogue: 0,0:08:15.97,0:08:17.49,Default,,0,0,0,,Wait for me!
+Dialogue: 0,0:08:17.57,0:08:19.17,Default,,0,0,0,,If I just stood here,
+Dialogue: 0,0:08:19.25,0:08:23.01,Default,,0,0,0,,I wonder if they'd even notice\Nthat I'm not with them!
+Dialogue: 0,0:08:23.09,0:08:24.85,Default,,0,0,0,,Tecna! Great!
+Dialogue: 0,0:08:26.45,0:08:27.73,Default,,0,0,0,,- Hey...\N- Hey!
+Dialogue: 0,0:08:27.81,0:08:29.41,Default,,0,0,0,,- Everybody alright?\N- Uhh..!
+Dialogue: 0,0:08:33.93,0:08:35.89,Default,,0,0,0,,Really! Hmph!
+Dialogue: 0,0:08:35.97,0:08:37.33,Default,,0,0,0,,How are you?
+Dialogue: 0,0:08:38.49,0:08:40.13,Default,,0,0,0,,Hello, Riven!
+Dialogue: 0,0:08:42.25,0:08:43.41,Default,,0,0,0,,Hey.
+Dialogue: 0,0:08:44.77,0:08:45.81,Default,,0,0,0,,Hey.
+Dialogue: 0,0:08:49.37,0:08:50.77,Default,,0,0,0,,BOTH: Boys!
+Dialogue: 0,0:09:03.89,0:09:06.33,Default,,0,0,0,,Whoa! That was close!
+Dialogue: 0,0:09:06.41,0:09:08.37,Default,,0,0,0,,Hang in there, Avalon!
+Dialogue: 0,0:09:10.85,0:09:13.65,Default,,0,0,0,,There she is.\NNow keep it quiet, you beasts!
+Dialogue: 0,0:09:14.81,0:09:17.65,Default,,0,0,0,,Come on, Professor.\NI can't leave you here.
+Dialogue: 0,0:09:17.73,0:09:19.97,Default,,0,0,0,,I'm taking you back to Alfea. Uff!
+Dialogue: 0,0:09:20.05,0:09:22.89,Default,,0,0,0,,Is this the weight of knowledge\Nor just too many carbs?
+Dialogue: 0,0:09:26.05,0:09:28.09,Default,,0,0,0,,Oh no!\NThere isn't a mall in sight!
+Dialogue: 0,0:09:28.17,0:09:29.81,Default,,0,0,0,,What the world am I gonna do?
+Dialogue: 0,0:09:29.89,0:09:34.81,Default,,0,0,0,,Toota Patoota!\NToota patoota! Toota.
+Dialogue: 0,0:09:36.29,0:09:37.73,Default,,0,0,0,,What you got there, Timmy?
+Dialogue: 0,0:09:37.81,0:09:40.73,Default,,0,0,0,,The sensors are picking up\Nanother ship, just ahead of us.
+Dialogue: 0,0:09:40.81,0:09:42.21,Default,,0,0,0,,But we're above the Wildlands.
+Dialogue: 0,0:09:42.29,0:09:44.45,Default,,0,0,0,,There should be no one else\Nout here.
+Dialogue: 0,0:09:46.25,0:09:47.89,Default,,0,0,0,,THE GIRLS SCREAM
+Dialogue: 0,0:09:47.97,0:09:51.53,Default,,0,0,0,,It's all right, ladies...\Neverything's under control now.
+Dialogue: 0,0:09:51.61,0:09:53.01,Default,,0,0,0,,I would like to thank you,
+Dialogue: 0,0:09:53.09,0:09:55.49,Default,,0,0,0,,on everyone's behalf,\Nfor saving our lives.
+Dialogue: 0,0:09:55.57,0:09:57.09,Default,,0,0,0,,Bloom, are you all right?
+Dialogue: 0,0:09:57.17,0:10:00.53,Default,,0,0,0,,Of course. I can take care\Nof myself, I'll have you know.
+Dialogue: 0,0:10:00.61,0:10:02.01,Default,,0,0,0,,- I know, I just...\N- What?
+Dialogue: 0,0:10:02.09,0:10:04.77,Default,,0,0,0,,Did you expect me\Nto burst into tears or something?
+Dialogue: 0,0:10:04.85,0:10:06.77,Default,,0,0,0,,No I...Hmph...
+Dialogue: 0,0:10:06.85,0:10:08.57,Default,,0,0,0,,Ooh! What's wrong with me?
+Dialogue: 0,0:10:08.65,0:10:11.37,Default,,0,0,0,,Everything I say and do is all wrong.
+Dialogue: 0,0:10:11.45,0:10:13.81,Default,,0,0,0,,Well, not a banner day\Nfor romance, huh?
+Dialogue: 0,0:10:13.89,0:10:15.89,Default,,0,0,0,,Everybody prepare, we're landing.
+Dialogue: 0,0:10:23.93,0:10:24.93,Default,,0,0,0,,Wheeeee!
+Dialogue: 0,0:10:25.01,0:10:26.41,Default,,0,0,0,,Faster!
+Dialogue: 0,0:10:29.13,0:10:31.53,Default,,0,0,0,,Hee hee hee hee...Yeow!
+Dialogue: 0,0:10:32.53,0:10:35.33,Default,,0,0,0,,What's this? Oh no!
+Dialogue: 0,0:10:35.41,0:10:37.01,Default,,0,0,0,,This is just pathetic.
+Dialogue: 0,0:10:38.89,0:10:40.85,Default,,0,0,0,,Argh! Clumsy fool!
+Dialogue: 0,0:10:42.93,0:10:44.69,Default,,0,0,0,,This is ridiculous!
+Dialogue: 0,0:10:45.73,0:10:48.81,Default,,0,0,0,,To think that I'm trying\Nto help a Pixie!
+Dialogue: 0,0:10:48.89,0:10:50.61,Default,,0,0,0,,Oh, she's out cold!
+Dialogue: 0,0:10:51.69,0:10:53.33,Default,,0,0,0,,A little ice should do the trick.
+Dialogue: 0,0:10:53.41,0:10:55.97,Default,,0,0,0,,Mm...Wh-what.. Ooh..
+Dialogue: 0,0:10:56.05,0:10:57.45,Default,,0,0,0,,My poor head!
+Dialogue: 0,0:10:57.53,0:11:00.81,Default,,0,0,0,,Huh? What happened?\NOh, right! I'd better hurry!
+Dialogue: 0,0:11:03.65,0:11:05.89,Default,,0,0,0,,Should I get this one...Or that one?
+Dialogue: 0,0:11:05.97,0:11:09.29,Default,,0,0,0,,Just pick the one you like best.\NThey're both nice.
+Dialogue: 0,0:11:09.37,0:11:11.21,Default,,0,0,0,,Alright then, I like this one.
+Dialogue: 0,0:11:11.29,0:11:14.01,Default,,0,0,0,,But what if it's not warm enough.\NHow about...
+Dialogue: 0,0:11:14.09,0:11:17.21,Default,,0,0,0,,Flora! You can't make a fashion\Ndecision to save your life!
+Dialogue: 0,0:11:17.29,0:11:18.85,Default,,0,0,0,,Well, not everybody in the world
+Dialogue: 0,0:11:18.93,0:11:20.77,Default,,0,0,0,,can be an expert shopper\Nlike you, Stella.
+Dialogue: 0,0:11:20.85,0:11:23.37,Default,,0,0,0,,I know. Isn't that a shame?
+Dialogue: 0,0:11:23.45,0:11:25.85,Default,,0,0,0,,I can't believe\Nshe snapped at me like that!
+Dialogue: 0,0:11:25.93,0:11:27.61,Default,,0,0,0,,Bloom's just stressed out.
+Dialogue: 0,0:11:27.69,0:11:31.05,Default,,0,0,0,,She would've snapped at anyone,\Nyou know...Even Avalon.
+Dialogue: 0,0:11:31.13,0:11:32.69,Default,,0,0,0,,Now why do you think\Nhe's on my mind?
+Dialogue: 0,0:11:32.77,0:11:34.61,Default,,0,0,0,,Hey, chill! I was just kidding!
+Dialogue: 0,0:11:36.29,0:11:38.57,Default,,0,0,0,,Hey! What do you think\Nof my hat? Like it?
+Dialogue: 0,0:11:38.65,0:11:40.65,Default,,0,0,0,,Uh, yeah. It looks cool.
+Dialogue: 0,0:11:40.73,0:11:42.21,Default,,0,0,0,,Cool? It looks cool.
+Dialogue: 0,0:11:42.29,0:11:43.97,Default,,0,0,0,,That's all\Nyou can say about it, is it?
+Dialogue: 0,0:11:44.05,0:11:45.77,Default,,0,0,0,,Um, I mean...
+Dialogue: 0,0:11:45.85,0:11:48.09,Default,,0,0,0,,It looks...It looks warm.
+Dialogue: 0,0:11:48.17,0:11:49.69,Default,,0,0,0,,Why do you say that?
+Dialogue: 0,0:11:49.77,0:11:52.57,Default,,0,0,0,,What?! It's a ski hat!\NIsn't it supposed to be warm?
+Dialogue: 0,0:11:52.65,0:11:55.13,Default,,0,0,0,,Argh! You're unbelievable!
+Dialogue: 0,0:11:57.01,0:11:58.25,Default,,0,0,0,,Here we go!
+Dialogue: 0,0:11:58.33,0:12:02.01,Default,,0,0,0,,And-a-one, and-a-two,\Nand...to Pixie Village!
+Dialogue: 0,0:12:04.49,0:12:06.97,Default,,0,0,0,,To Pixie Village(!)
+Dialogue: 0,0:12:07.05,0:12:11.61,Default,,0,0,0,,Soon, I'll wrap my fingers around\Nthe final piece of the Codex.
+Dialogue: 0,0:12:11.69,0:12:14.29,Default,,0,0,0,,Revenge will be mine!
+Dialogue: 0,0:12:14.37,0:12:16.53,Default,,0,0,0,,Ahh! Home at last!
+Dialogue: 0,0:12:16.61,0:12:18.41,Default,,0,0,0,,Now, for the magic antidote.
+Dialogue: 0,0:12:18.49,0:12:19.65,Default,,0,0,0,,Hey, Livi's here!
+Dialogue: 0,0:12:20.89,0:12:24.17,Default,,0,0,0,,THE PIXIES GREET LIVY
+Dialogue: 0,0:12:24.25,0:12:27.97,Default,,0,0,0,,Livy, what happened?\NYou've been gone so long!
+Dialogue: 0,0:12:28.05,0:12:29.41,Default,,0,0,0,,- No time to explain.\N- Mwahaha!
+Dialogue: 0,0:12:29.49,0:12:31.53,Default,,0,0,0,,- Quick! I need to poison a flower.\N- What?
+Dialogue: 0,0:12:31.61,0:12:33.81,Default,,0,0,0,,Avalon has been flowered\Nby Palladium.
+Dialogue: 0,0:12:33.89,0:12:36.41,Default,,0,0,0,,No, I mean,\Npoison has bloomed in Avalon.
+Dialogue: 0,0:12:36.49,0:12:38.05,Default,,0,0,0,,Or was it the flower that was...
+Dialogue: 0,0:12:38.13,0:12:41.53,Default,,0,0,0,,To make a short story long:\Nsomebody's in trouble.
+Dialogue: 0,0:12:41.61,0:12:43.45,Default,,0,0,0,,I need the magic Alga\Nfrom the fountain.
+Dialogue: 0,0:12:43.53,0:12:45.49,Default,,0,0,0,,But who's in trouble, Livy?
+Dialogue: 0,0:12:45.57,0:12:47.29,Default,,0,0,0,,You are!
+Dialogue: 0,0:12:47.37,0:12:49.17,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:12:50.97,0:12:52.89,Default,,0,0,0,,How do we get up to the top?
+Dialogue: 0,0:12:52.97,0:12:55.61,Default,,0,0,0,,We need to take\Nthe cable car over there.
+Dialogue: 0,0:12:55.69,0:12:57.49,Default,,0,0,0,,Well, what are we waiting for?\NLet's go!
+Dialogue: 0,0:12:57.57,0:12:59.21,Default,,0,0,0,,- Alright!\N- Yeah!
+Dialogue: 0,0:12:59.29,0:13:01.81,Default,,0,0,0,,Are you sure that thing is safe?\NIt looks kinda old.
+Dialogue: 0,0:13:01.89,0:13:03.85,Default,,0,0,0,,Ooh! I'm terrified of heights!
+Dialogue: 0,0:13:03.93,0:13:05.73,Default,,0,0,0,,You can fly? What's the problem?
+Dialogue: 0,0:13:05.81,0:13:07.05,Default,,0,0,0,,Alright!
+Dialogue: 0,0:13:07.13,0:13:08.77,Default,,0,0,0,,Come on, guys.\NIt's getting late
+Dialogue: 0,0:13:08.85,0:13:11.69,Default,,0,0,0,,and I don't want to miss out\Non any snowboarding time!
+Dialogue: 0,0:13:13.25,0:13:15.21,Default,,0,0,0,,GRUNTING AND GROANING
+Dialogue: 0,0:13:25.97,0:13:27.65,Default,,0,0,0,,Huh?! Oh no!
+Dialogue: 0,0:13:27.73,0:13:29.61,Default,,0,0,0,,The antidote for Avalon!
+Dialogue: 0,0:13:29.69,0:13:31.25,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:13:31.33,0:13:34.21,Default,,0,0,0,,FRIGHTENED GASPS
+Dialogue: 0,0:13:34.29,0:13:36.41,Default,,0,0,0,,I have come for your Codex.
+Dialogue: 0,0:13:38.01,0:13:40.53,Default,,0,0,0,,Be gone, you witch!\NWe have no Codex!
+Dialogue: 0,0:13:40.61,0:13:42.17,Default,,0,0,0,,Oh, really?
+Dialogue: 0,0:13:42.25,0:13:43.45,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:13:43.53,0:13:46.01,Default,,0,0,0,,Nature divine, twirling vines!
+Dialogue: 0,0:13:46.09,0:13:48.45,Default,,0,0,0,,Huh?! What the...Oh!
+Dialogue: 0,0:13:49.81,0:13:51.25,Default,,0,0,0,,That was fun.
+Dialogue: 0,0:13:51.33,0:13:54.53,Default,,0,0,0,,Give me the Codex, or\NI'll send you back to the ice age!
+Dialogue: 0,0:13:59.85,0:14:01.81,Default,,0,0,0,,It'll be dark before long.
+Dialogue: 0,0:14:01.89,0:14:05.25,Default,,0,0,0,,To be exact, we still have\Nfourty-three minutes of daylight.
+Dialogue: 0,0:14:05.33,0:14:07.17,Default,,0,0,0,,Well then, let's go!
+Dialogue: 0,0:14:07.25,0:14:10.05,Default,,0,0,0,,Last one down\Nis a rotten egg salad!
+Dialogue: 0,0:14:10.13,0:14:12.21,Default,,0,0,0,,That'll be you, Sky,\Nafter I scramble you!
+Dialogue: 0,0:14:12.29,0:14:14.05,Default,,0,0,0,,Ha! Fat chance!
+Dialogue: 0,0:14:16.53,0:14:18.89,Default,,0,0,0,,Come on, Piff! Let's show them!
+Dialogue: 0,0:14:18.97,0:14:21.05,Default,,0,0,0,,ALL: Yahoo!
+Dialogue: 0,0:14:21.13,0:14:22.17,Default,,0,0,0,,Take your best shot!
+Dialogue: 0,0:14:22.25,0:14:24.33,Default,,0,0,0,,Never! Thorn blades!
+Dialogue: 0,0:14:24.41,0:14:27.05,Default,,0,0,0,,I'll turn you all\Ninto pretty little ice cubes!
+Dialogue: 0,0:14:28.53,0:14:30.37,Default,,0,0,0,,Hey! Fight me, not them!
+Dialogue: 0,0:14:30.45,0:14:33.25,Default,,0,0,0,,Mastiffs! Crush the village!
+Dialogue: 0,0:14:33.33,0:14:35.61,Default,,0,0,0,,No! No! Please no!
+Dialogue: 0,0:14:35.69,0:14:36.81,Default,,0,0,0,,No, you can't do that.
+Dialogue: 0,0:14:36.89,0:14:38.45,Default,,0,0,0,,That's it! Smash it all!
+Dialogue: 0,0:14:38.53,0:14:40.89,Default,,0,0,0,,No, please stop! Listen to me.
+Dialogue: 0,0:14:40.97,0:14:43.49,Default,,0,0,0,,If you spare our village,\NI'll give you the Codex.
+Dialogue: 0,0:14:43.57,0:14:44.97,Default,,0,0,0,,ALL: Huh?!
+Dialogue: 0,0:14:45.05,0:14:47.21,Default,,0,0,0,,Unfortunately, we have no choice.
+Dialogue: 0,0:14:47.29,0:14:49.25,Default,,0,0,0,,Alright. Here it is.
+Dialogue: 0,0:14:49.33,0:14:50.53,Default,,0,0,0,,Finally, it's mine!
+Dialogue: 0,0:14:50.61,0:14:51.89,Default,,0,0,0,,- Huh?! What the...\N- Got it!
+Dialogue: 0,0:14:51.97,0:14:54.61,Default,,0,0,0,,- Pesky little Pixie!\N-ALL: Yay! Way to go, Livy!
+Dialogue: 0,0:14:54.69,0:14:57.93,Default,,0,0,0,,Hmph...Very well...Ice wave!
+Dialogue: 0,0:14:58.01,0:14:59.61,Default,,0,0,0,,I'll get you yet!
+Dialogue: 0,0:15:04.69,0:15:06.33,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:15:06.41,0:15:08.17,Default,,0,0,0,,Ah! The Codex!
+Dialogue: 0,0:15:08.25,0:15:09.33,Default,,0,0,0,,Tada!
+Dialogue: 0,0:15:09.41,0:15:10.89,Default,,0,0,0,,Come here, you...
+Dialogue: 0,0:15:15.93,0:15:17.45,Default,,0,0,0,,Cursed Pixie!
+Dialogue: 0,0:15:17.53,0:15:20.17,Default,,0,0,0,,Gloomix! Icy polar ghost!
+Dialogue: 0,0:15:21.81,0:15:25.57,Default,,0,0,0,,Lost her! I'm a Super-Pixie!
+Dialogue: 0,0:15:25.65,0:15:27.89,Default,,0,0,0,,Woohoo!
+Dialogue: 0,0:15:27.97,0:15:30.45,Default,,0,0,0,,- Hey, Riven! Look behind you!\N- Huh?
+Dialogue: 0,0:15:30.53,0:15:32.69,Default,,0,0,0,,- There's a bear!\N- I don't see anything!
+Dialogue: 0,0:15:32.77,0:15:34.17,Default,,0,0,0,,Just kidding, ahah!
+Dialogue: 0,0:15:34.25,0:15:36.25,Default,,0,0,0,,Hey, Sky! Watch out for that tree!
+Dialogue: 0,0:15:36.33,0:15:39.01,Default,,0,0,0,,Nice try!\NBut I'm not falling for that!
+Dialogue: 0,0:15:39.09,0:15:40.57,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:15:42.53,0:15:44.41,Default,,0,0,0,,See you later!
+Dialogue: 0,0:15:44.49,0:15:46.37,Default,,0,0,0,,I'm getting closer!
+Dialogue: 0,0:15:46.45,0:15:49.29,Default,,0,0,0,,Oh...I dunno where I'm going...
+Dialogue: 0,0:15:49.37,0:15:51.69,Default,,0,0,0,,but I hope I get there soon!
+Dialogue: 0,0:15:51.77,0:15:54.17,Default,,0,0,0,,- Howdy, slowpoke!\N- Aww, man!
+Dialogue: 0,0:15:54.25,0:15:55.25,Default,,0,0,0,,Heheh!
+Dialogue: 0,0:15:55.33,0:15:57.17,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:15:57.25,0:15:58.69,Default,,0,0,0,,What was that?
+Dialogue: 0,0:15:58.77,0:16:00.29,Default,,0,0,0,,- What the...\N- Layla!
+Dialogue: 0,0:16:00.37,0:16:02.97,Default,,0,0,0,,I'll say!\NIt took you boys long enough!
+Dialogue: 0,0:16:07.33,0:16:08.97,Default,,0,0,0,,Oh, where am I?
+Dialogue: 0,0:16:13.49,0:16:15.77,Default,,0,0,0,,What kind of place is this?!
+Dialogue: 0,0:16:15.85,0:16:17.93,Default,,0,0,0,,"This" is Downland.\N"This" is my place
+Dialogue: 0,0:16:18.01,0:16:20.25,Default,,0,0,0,,and you are trespassers!
+Dialogue: 0,0:16:20.33,0:16:23.57,Default,,0,0,0,,I am Princess Amentia,\Nand I ask the questions here!
+Dialogue: 0,0:16:26.09,0:16:27.49,Default,,0,0,0,,It's getting quite dark.
+Dialogue: 0,0:16:27.57,0:16:29.05,Default,,0,0,0,,Perhaps we should get back to town.
+Dialogue: 0,0:16:29.13,0:16:31.17,Default,,0,0,0,,Well, according to my calculations,
+Dialogue: 0,0:16:31.25,0:16:33.69,Default,,0,0,0,,we have time for one last run\Ndown the mountain.
+Dialogue: 0,0:16:33.77,0:16:35.29,Default,,0,0,0,,Come on! What are we waiting for?
+Dialogue: 0,0:16:35.37,0:16:37.21,Default,,0,0,0,,- Brandon, any more?\N- Sure.
+Dialogue: 0,0:16:37.29,0:16:39.81,Default,,0,0,0,,By the way, don't you find\NBloom is acting strange?
+Dialogue: 0,0:16:39.89,0:16:42.49,Default,,0,0,0,,- How so?\N- She's having fun without Avalon!
+Dialogue: 0,0:16:42.57,0:16:44.85,Default,,0,0,0,,Still, I bet she wishes\Nhe were here.
+Dialogue: 0,0:16:49.37,0:16:50.77,Default,,0,0,0,,What is happening here?
+Dialogue: 0,0:16:50.85,0:16:52.49,Default,,0,0,0,,Please! Help me!
+Dialogue: 0,0:16:52.57,0:16:54.69,Default,,0,0,0,,She wants to steal this.\NShe's a thief!
+Dialogue: 0,0:16:54.77,0:16:57.13,Default,,0,0,0,,I will have that Codex.\NAnd no one will stop me.
+Dialogue: 0,0:16:57.21,0:17:00.37,Default,,0,0,0,,You know, you just got here\Nand I already hate you.
+Dialogue: 0,0:17:00.45,0:17:01.85,Default,,0,0,0,,How dare you?!
+Dialogue: 0,0:17:01.93,0:17:03.93,Default,,0,0,0,,Watch yourself! I am the law here!
+Dialogue: 0,0:17:04.01,0:17:05.97,Default,,0,0,0,,You don't know\Nwho you're talking to, do you?
+Dialogue: 0,0:17:06.05,0:17:08.21,Default,,0,0,0,,- Go away!\N- Woah!
+Dialogue: 0,0:17:08.29,0:17:10.29,Default,,0,0,0,,Ooh! I really don't like heights!
+Dialogue: 0,0:17:10.37,0:17:12.49,Default,,0,0,0,,It's alright.\NWe're almost there, Lockette.
+Dialogue: 0,0:17:12.57,0:17:14.93,Default,,0,0,0,,ALL SCREAM
+Dialogue: 0,0:17:15.01,0:17:16.41,Default,,0,0,0,,What was that?
+Dialogue: 0,0:17:16.49,0:17:18.77,Default,,0,0,0,,What's going on?\NWhy are we stopped?
+Dialogue: 0,0:17:18.85,0:17:20.29,Default,,0,0,0,,There's a roof hatch here.
+Dialogue: 0,0:17:20.37,0:17:22.25,Default,,0,0,0,,Guys, I think\NI'm gonna need a leg-up.
+Dialogue: 0,0:17:23.29,0:17:25.17,Default,,0,0,0,,- Oh, boy!\N- Timmy, what's wrong?
+Dialogue: 0,0:17:25.25,0:17:27.25,Default,,0,0,0,,The cable's frayed.\NIt's about to snap.
+Dialogue: 0,0:17:27.33,0:17:29.37,Default,,0,0,0,,I knew it! We're doomed!
+Dialogue: 0,0:17:29.45,0:17:30.85,Default,,0,0,0,,ALL SCREAM
+Dialogue: 0,0:17:30.93,0:17:33.01,Default,,0,0,0,,- We're going to fall!\N- Oh no! Oh no!
+Dialogue: 0,0:17:33.09,0:17:34.49,Default,,0,0,0,,Come on! Let's transform.
+Dialogue: 0,0:17:34.57,0:17:36.61,Default,,0,0,0,,Magic doesn't work in this place,\Nremember?
+Dialogue: 0,0:17:36.69,0:17:40.13,Default,,0,0,0,,And the last convergence\Nwe tried had disastrous results!
+Dialogue: 0,0:17:41.25,0:17:43.29,Default,,0,0,0,,Ooh! Livy isn't back yet!
+Dialogue: 0,0:17:43.37,0:17:46.77,Default,,0,0,0,,Perhaps I can simulate the antidote\Nwith what's in the lab.
+Dialogue: 0,0:17:50.97,0:17:52.37,Default,,0,0,0,,So, we can't transform.
+Dialogue: 0,0:17:52.45,0:17:53.45,Default,,0,0,0,,What now?
+Dialogue: 0,0:17:53.53,0:17:54.61,Default,,0,0,0,,How I wish I could fly!
+Dialogue: 0,0:17:54.69,0:17:56.45,Default,,0,0,0,,Come on, guys!\NThink of something.
+Dialogue: 0,0:17:56.53,0:17:58.17,Default,,0,0,0,,Why don't you\Ncome up with an idea, huh?
+Dialogue: 0,0:17:58.25,0:17:59.77,Default,,0,0,0,,- We'll find a solution.\N- Oh, I can't.
+Dialogue: 0,0:17:59.85,0:18:01.21,Default,,0,0,0,,- This is stupid!\N- Yeah, right!
+Dialogue: 0,0:18:01.29,0:18:03.13,Default,,0,0,0,,We should've stayed\Nat Red Fountain!
+Dialogue: 0,0:18:03.21,0:18:05.69,Default,,0,0,0,,Quiet! Let's not panic!
+Dialogue: 0,0:18:05.77,0:18:08.57,Default,,0,0,0,,Let's keep our cool\Nand work together, okay?
+Dialogue: 0,0:18:09.57,0:18:10.97,Default,,0,0,0,,Okay?!
+Dialogue: 0,0:18:11.05,0:18:12.61,Default,,0,0,0,,As Aunt Cloche used to say:
+Dialogue: 0,0:18:12.69,0:18:15.49,Default,,0,0,0,,"Don't panic!" Now does anyone know\Nhow to land a plane?
+Dialogue: 0,0:18:15.57,0:18:17.73,Default,,0,0,0,,TECNA: So, Bloom. What's the plan?
+Dialogue: 0,0:18:17.81,0:18:19.33,Default,,0,0,0,,Come on!
+Dialogue: 0,0:18:21.37,0:18:24.21,Default,,0,0,0,,I guess I should've brought\Nmore soldiers!
+Dialogue: 0,0:18:24.29,0:18:26.21,Default,,0,0,0,,You can't beat me. Surrender now.
+Dialogue: 0,0:18:26.29,0:18:28.49,Default,,0,0,0,,Amentia never surrenders!
+Dialogue: 0,0:18:28.57,0:18:30.85,Default,,0,0,0,,ICY GRUNTS
+Dialogue: 0,0:18:34.85,0:18:36.29,Default,,0,0,0,,Sunset. Time's up.
+Dialogue: 0,0:18:36.37,0:18:37.37,Default,,0,0,0,,It's got to work.
+Dialogue: 0,0:18:37.45,0:18:39.05,Default,,0,0,0,,Here, Professor. Drink this.
+Dialogue: 0,0:18:39.13,0:18:40.53,Default,,0,0,0,,Okay. I have an idea.
+Dialogue: 0,0:18:40.61,0:18:43.69,Default,,0,0,0,,First, I need everybody\Nto take off their snow jackets.
+Dialogue: 0,0:18:46.33,0:18:48.29,Default,,0,0,0,,- How's it going there?\N- It's going great!
+Dialogue: 0,0:18:48.37,0:18:50.57,Default,,0,0,0,,By the way, we'll need\Na strut on that quadrant.
+Dialogue: 0,0:18:50.65,0:18:52.49,Default,,0,0,0,,I know we don't have our computers,
+Dialogue: 0,0:18:52.57,0:18:56.17,Default,,0,0,0,,but we should be able to calculate\Nstability with algebraic equations.
+Dialogue: 0,0:18:56.25,0:18:58.05,Default,,0,0,0,,Yeah. Go for it Timmy.
+Dialogue: 0,0:18:59.21,0:19:01.01,Default,,0,0,0,,How's the stitching going?
+Dialogue: 0,0:19:01.09,0:19:02.29,Default,,0,0,0,,Very well.
+Dialogue: 0,0:19:02.37,0:19:05.09,Default,,0,0,0,,Flora showed us how to do\Na strong double backstitch.
+Dialogue: 0,0:19:05.17,0:19:07.25,Default,,0,0,0,,Good thing\NStella had all this thread!
+Dialogue: 0,0:19:07.33,0:19:09.85,Default,,0,0,0,,Of course! What if I needed\Nan emergency alteration
+Dialogue: 0,0:19:09.93,0:19:12.37,Default,,0,0,0,,and the tailor didn't have\Nthe right colour of thread?
+Dialogue: 0,0:19:12.45,0:19:14.17,Default,,0,0,0,,How's it looking up there, Layla?
+Dialogue: 0,0:19:14.25,0:19:15.77,Default,,0,0,0,,Not good.
+Dialogue: 0,0:19:15.85,0:19:17.25,Default,,0,0,0,,AMENTIA GRUNTS AND GROANS
+Dialogue: 0,0:19:18.65,0:19:20.45,Default,,0,0,0,,Come on!
+Dialogue: 0,0:19:20.53,0:19:22.61,Default,,0,0,0,,Cursed creature! Where did she go?
+Dialogue: 0,0:19:22.69,0:19:24.01,Default,,0,0,0,,I've got you now!
+Dialogue: 0,0:19:24.09,0:19:26.81,Default,,0,0,0,,- Oh really?\N- Really.
+Dialogue: 0,0:19:26.89,0:19:29.57,Default,,0,0,0,,Oh no! That was\Nmy favourite spear, you witch!
+Dialogue: 0,0:19:33.45,0:19:36.85,Default,,0,0,0,,Okay. That's it!\NTime to break the ice!
+Dialogue: 0,0:19:36.93,0:19:38.37,Default,,0,0,0,,And I'm more of the opinion
+Dialogue: 0,0:19:38.45,0:19:41.49,Default,,0,0,0,,that the ice is going to break you,\Nmy brainless new enemy!
+Dialogue: 0,0:19:41.57,0:19:45.97,Default,,0,0,0,,You hussy!\NNow I'm really getting peeved!
+Dialogue: 0,0:19:46.05,0:19:49.01,Default,,0,0,0,,Uh, guys?\NHow is it going down there?
+Dialogue: 0,0:19:49.09,0:19:50.89,Default,,0,0,0,,It's heavier than I expected.
+Dialogue: 0,0:19:50.97,0:19:53.21,Default,,0,0,0,,It's all right.\NWe'll get it through.
+Dialogue: 0,0:19:54.57,0:19:56.01,Default,,0,0,0,,Wow! It's awesome.
+Dialogue: 0,0:19:56.09,0:19:58.41,Default,,0,0,0,,Let's hope it works\Nas well as it looks!
+Dialogue: 0,0:19:59.61,0:20:02.57,Default,,0,0,0,,Just give me the Codex\Nand I'm outta here.
+Dialogue: 0,0:20:02.65,0:20:04.53,Default,,0,0,0,,No way.
+Dialogue: 0,0:20:04.61,0:20:07.65,Default,,0,0,0,,Listen, you can't win this...\NWhat's that?
+Dialogue: 0,0:20:07.73,0:20:09.65,Default,,0,0,0,,"That" is my Army.
+Dialogue: 0,0:20:09.73,0:20:11.01,Default,,0,0,0,,You're finished, Ice Queen!
+Dialogue: 0,0:20:11.09,0:20:12.89,Default,,0,0,0,,Don't count your chickens...
+Dialogue: 0,0:20:12.97,0:20:14.53,Default,,0,0,0,,...Before they're smashed!
+Dialogue: 0,0:20:14.61,0:20:16.53,Default,,0,0,0,,Soldiers! Attack!
+Dialogue: 0,0:20:17.65,0:20:20.37,Default,,0,0,0,,Oh my! Whatever shall we do?!
+Dialogue: 0,0:20:20.45,0:20:21.85,Default,,0,0,0,,Darkness!
+Dialogue: 0,0:20:21.93,0:20:24.97,Default,,0,0,0,,I'll get you...No!
+Dialogue: 0,0:20:25.05,0:20:26.89,Default,,0,0,0,,TRIX: Triple Trix wind blast!
+Dialogue: 0,0:20:26.97,0:20:28.53,Default,,0,0,0,,YELLING
+Dialogue: 0,0:20:29.73,0:20:31.17,Default,,0,0,0,,Everyone holding on?
+Dialogue: 0,0:20:31.25,0:20:32.25,Default,,0,0,0,,Ready.
+Dialogue: 0,0:20:32.33,0:20:34.13,Default,,0,0,0,,YELLING
+Dialogue: 0,0:20:34.21,0:20:37.05,Default,,0,0,0,,STELLA: This is crazy!
+Dialogue: 0,0:20:38.61,0:20:40.29,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:20:40.37,0:20:42.93,Default,,0,0,0,,The Trix took the Codex\Nand destroyed everything.
+Dialogue: 0,0:20:43.01,0:20:44.49,Default,,0,0,0,,I don't care about your Codex.
+Dialogue: 0,0:20:44.57,0:20:47.29,Default,,0,0,0,,But those witches\Nwill pay for making a fool of me!
+Dialogue: 0,0:20:47.37,0:20:48.97,Default,,0,0,0,,But, but you can't...
+Dialogue: 0,0:20:49.05,0:20:52.37,Default,,0,0,0,,Get up, you idiots! I want revenge!
+Dialogue: 0,0:20:52.45,0:20:55.33,Default,,0,0,0,,And I shall have it!\NTo that, I swear!
+Dialogue: 0,0:20:56.65,0:20:58.05,Default,,0,0,0,,AVALON COUGHS AND SPLUTTERS
+Dialogue: 0,0:20:58.13,0:20:59.53,Default,,0,0,0,,Oh! What happened?
+Dialogue: 0,0:21:00.53,0:21:02.13,Default,,0,0,0,,I did it! I saved you, Professor!
+Dialogue: 0,0:21:02.21,0:21:03.57,Default,,0,0,0,,That poisonous flower.
+Dialogue: 0,0:21:03.65,0:21:06.17,Default,,0,0,0,,Now I remember. Thank you so much!
+Dialogue: 0,0:21:06.25,0:21:09.17,Default,,0,0,0,,Don't mention it. Only did my duty!
+Dialogue: 0,0:21:09.25,0:21:10.77,Default,,0,0,0,,ALL: Aaah!
+Dialogue: 0,0:21:10.85,0:21:13.01,Default,,0,0,0,,You did it, Bloom!
+Dialogue: 0,0:21:13.09,0:21:15.69,Default,,0,0,0,,No, we did it together, as a team.
+Dialogue: 0,0:21:15.77,0:21:17.85,Default,,0,0,0,,I'm sorry, guys. I'll admit...
+Dialogue: 0,0:21:17.93,0:21:21.29,Default,,0,0,0,,I'd lost faith in us\Nas a team lately.
+Dialogue: 0,0:21:21.37,0:21:24.85,Default,,0,0,0,,Oh, Sky! I'd even lost faith in you!\NCan you forgive me?
+Dialogue: 0,0:21:24.93,0:21:27.65,Default,,0,0,0,,Of course. And don't worry.\NI'll always be there for you!
+Dialogue: 0,0:21:27.73,0:21:30.25,Default,,0,0,0,,Oh? What's that?
+Dialogue: 0,0:21:30.33,0:21:31.37,Default,,0,0,0,,It's a Charmix!
+Dialogue: 0,0:21:31.45,0:21:33.09,Default,,0,0,0,,It's something a fairy can earn...
+Dialogue: 0,0:21:33.17,0:21:35.81,Default,,0,0,0,,when she manages\Nto overcome her weaknesses.
+Dialogue: 0,0:21:37.01,0:21:39.21,Default,,0,0,0,,My magic, it feels...Stronger!
+Dialogue: 0,0:21:39.29,0:21:41.77,Default,,0,0,0,,ALL CHEER
+Dialogue: 0,0:21:43.97,0:21:45.69,Default,,0,0,0,,Finally! You're back.
+Dialogue: 0,0:21:45.77,0:21:47.89,Default,,0,0,0,,With a little present.
+Dialogue: 0,0:21:49.05,0:21:50.53,Default,,0,0,0,,At last!
+Dialogue: 0,0:21:50.61,0:21:52.53,Default,,0,0,0,,The last piece of the Codex\Nis mine,
+Dialogue: 0,0:21:52.61,0:21:54.85,Default,,0,0,0,,and with it...Ultimate power!
+Dialogue: 0,0:21:54.93,0:21:58.37,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:21:58.45,0:22:00.69,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:22:00.77,0:22:04.93,Default,,0,0,0,,Icy, Darcy and Stormy\Nwant to play a trick on the fairies
+Dialogue: 0,0:22:05.01,0:22:09.61,Default,,0,0,0,,and use their magic to take control\Nof the army of forest creatures.
+Dialogue: 0,0:22:09.69,0:22:13.49,Default,,0,0,0,,Which one of the fairies\Nwill gain the power of Charmix?
